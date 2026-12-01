@@ -1,0 +1,37 @@
+{
+  "statement": "CircularT24.t24",
+  "scope": "exact circular sorting number for arbitrary transpositions on 24 labels",
+  "date": "2026-12-01",
+  "lean_source_sha256": "6604194fceda4d2cecd31908bcfe8a8047051e8d2a4a73c93f0dcd488120cce7",
+  "toolchains": [
+    {
+      "version": "4.34.1",
+      "commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "release_archive_sha256": "65f22a4f047738ec742667b3247e836a86ebf06eabc12655c3dee00637e37866",
+      "fresh_lake_build": "passed",
+      "kernel_replay": "passed"
+    },
+    {
+      "version": "4.35.0",
+      "commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "fresh_lake_build": "passed",
+      "kernel_replay": "passed",
+      "independent_nanoda_theorem_closure": {
+        "verdict": "passed",
+        "declarations": 2668,
+        "typechecker_errors": 0,
+        "pretty_printer_errors": 1
+      }
+    }
+  ],
+  "transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "negative_controls": {
+    "false_upper_bound_20": "rejected",
+    "removed_orbit_representative": "rejected"
+  },
+  "linux_sandboxed_comparator": "not_run"
+}
