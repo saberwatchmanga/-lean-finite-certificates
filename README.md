@@ -59,3 +59,8 @@ The released 237-module source closure was completely rebuilt from source, with 
 This strengthens the previous necessary distance threshold of 1.90 for configurations with energy at most 32.717. It does not establish global minimality or claim first formalization. Unfinished global-search notes remain outside the release.
 
 十电荷的新增阶段成果：只要总能量不超过32.717，就一定有一对电荷相距超过1.935。它排除了一类低能量排列，尚未确定全局最低能量；源码重建、公理审计和故意改错测试已完成。
+
+## Bergman ratio on the unit disk
+
+[BergmanRatioGap](BergmanRatioGap/) formalizes a strict uniform gap below 1
+for the unit-disk ratio posed in MathOverflow 506221.
