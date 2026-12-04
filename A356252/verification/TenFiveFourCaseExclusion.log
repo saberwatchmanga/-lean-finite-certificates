@@ -1,0 +1,3 @@
+'PentagramTenFiveGeometricScope.ten_direction_five_parallel_impossible_by_four_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

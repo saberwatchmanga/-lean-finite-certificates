@@ -1,0 +1,4 @@
+{"removed_merged": [14, 12], "control": 9936, "missing_star": [4, 12, 18, 19, 22]}
+{"removed_merged": [14, 12], "totals": {"tested": 2160, "all_planned_stars_legal": 7}}
+{"removed_merged": [14, 22], "control": 9936, "missing_star": [4, 18, 19, 21, 22]}
+{"removed_merged": [14, 22], "totals": {"tested": 2160, "all_planned_stars_legal": 0}}

@@ -1,0 +1,8 @@
+'PentagramFiveRowMatchingExclusion.scope_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PentagramFiveRowMatchingExclusion.not_nine_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PentagramFiveRowMatchingExclusion.at_least_ten_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PentagramFiveRowMatchingExclusion.of_canDraw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PentagramFiveRowMatchingExclusion.not_all_missing_partners_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PentagramFiveRowMatchingExclusion.singleton_contact_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
